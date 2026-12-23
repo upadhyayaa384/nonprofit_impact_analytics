@@ -218,3 +218,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# IDE settings
+.idea/
+.vscode/
+
+# macOS system files
+.DS_Store
