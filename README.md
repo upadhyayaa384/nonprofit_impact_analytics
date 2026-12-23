@@ -5,6 +5,7 @@ An end-to-end data analytics project exploring workforce outcomes, program compl
 ## Interactive Dashboard
 
 [**Live Tableau Public Dashboard**](https://public.tableau.com/views/NonprofitImpactCohortAnalytics/ImpactOverview?:language=en-US&publish=yes)
+![Nonprofit Impact & Cohort Analytics Dashboard](dashboard_preview.png)
 
 The dashboard includes interactive KPI cards, cohort comparisons, and a delivery-modality filter to explore participant outcomes.
 
